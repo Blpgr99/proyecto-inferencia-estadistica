@@ -1,0 +1,2 @@
+﻿hipotesis_nula,hipotesis_alternativa,proporcion_muestral,proporcion_hipotetica,estadistico_z,valor_p,decision_alpha_0_05
+H0: p = 0.50,H1: p > 0.50,0.5867,0.5,2.1229,0.016881,Rechazar H0

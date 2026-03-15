@@ -1,0 +1,2 @@
+﻿hipotesis_nula,hipotesis_alternativa,media_muestral,mu_hipotetica,estadistico_z,valor_p,decision_alpha_0_05
+H0: mu = 7,H1: mu < 7,6.9447,7.0,-0.7492,0.226865,No rechazar H0

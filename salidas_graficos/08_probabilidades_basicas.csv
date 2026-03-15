@@ -1,0 +1,6 @@
+﻿evento,valor
+P(A): duerme menos de 6 horas,0.12
+P(B): actividad física >= 3 días,0.5867
+P(A ∩ B),0.06
+P(A ∪ B),0.6467
+P(Aᶜ),0.88

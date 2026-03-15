@@ -1,0 +1,7 @@
+﻿variable,nivel_confianza,media_muestral,limite_inferior,limite_superior,ancho_intervalo
+horas_sueno,90%,6.9447,6.8232,7.0662,0.243
+horas_sueno,95%,6.9447,6.7999,7.0894,0.2895
+horas_sueno,99%,6.9447,6.7544,7.1349,0.3805
+actividad_fisica_dias,90%,2.86,2.6297,3.0903,0.4606
+actividad_fisica_dias,95%,2.86,2.5856,3.1344,0.5488
+actividad_fisica_dias,99%,2.86,2.4994,3.2206,0.7213
